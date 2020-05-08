@@ -2,6 +2,8 @@ Voor mijn online dating service heb ik een style guide.
 Hierin zal je lezen wat mijn concept is en maak ik visueel hoe dit er uit gaat zien.
 Dit omdat je dan een rode draad door je ontwerp heb waaraan je je houd zodat alles consistent blijft.
 
+![test](https://user-images.githubusercontent.com/55765650/81425511-05485f00-9158-11ea-87ef-0a45d147c59b.jpg)
+
 <img width="530" alt="typografie" src="https://user-images.githubusercontent.com/55765650/81412207-d0caa800-9143-11ea-80cc-752c5ca4c29d.png">
 
 Hier onder zie je de meest primaire kleuren die ik ga gebruiken op mijn pagina.
