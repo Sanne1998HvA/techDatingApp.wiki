@@ -2,6 +2,8 @@ Voor mijn online dating service heb ik een style guide.
 Hierin zal je lezen wat mijn concept is en maak ik visueel hoe dit er uit gaat zien.
 Dit omdat je dan een rode draad door je ontwerp heb waaraan je je houd zodat alles consistent blijft.
 
+![test12345](https://user-images.githubusercontent.com/55765650/81426849-12fee400-915a-11ea-8d7b-8a7210078e51.jpg)
+
 ![test123](https://user-images.githubusercontent.com/55765650/81425783-84d62e00-9158-11ea-802a-b3f7bdcd00a8.jpg)
 
 ![testkopie](https://user-images.githubusercontent.com/55765650/81425625-40e32900-9158-11ea-88f7-16dee1e9f275.jpg)
