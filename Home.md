@@ -1,3 +1,5 @@
 # Welcome to the techDatingApp wiki!
 
-![](/beeld/styleguide.png)
+![styleguide](beeld/styleguide.png)
+
+[[(beeld/styleguide.png]]
