@@ -1,4 +1,4 @@
-# Welcome! 
-## Je bent in de wiki van Sanne Kes beland!
+# Welkom in de wiki van Sanne Kes! 
+### Project Tech 19/20
 
-Intro project.
+Introductie project tech
