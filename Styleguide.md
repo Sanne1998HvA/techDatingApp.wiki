@@ -1,7 +1,14 @@
-Voor mijn online dating service heb ik een style guide.
-Hierin zal je lezen wat mijn concept is en maak ik visueel hoe dit er uit gaat zien.
-Dit omdat je dan een rode draad door je ontwerp heb waaraan je je houd zodat alles consistent blijft.
+# De styleguide van LovingYou
 
+**Voor mijn online dating service heb ik een style guide.** <br>
+**Hierin zal je lezen wat mijn concept is en maak ik visueel hoe dit er uit gaat zien.**<br>
+**Dit omdat je dan een rode draad door je ontwerp zodat alles consistent blijft.**
+
+Dit is het logo van de datingservice LovingYou.
+![logo](https://user-images.githubusercontent.com/55765650/81430701-2614b280-9160-11ea-8885-ae8faacf3d3c.jpg)
+
+De typografie die ik ga gebruiken is de Roboto.
+Hier onder zie je de typografie die ik ga gebruiken.
 ![typografie](https://user-images.githubusercontent.com/55765650/81427445-1cd51700-915b-11ea-9df9-3abc9f114b46.jpg)
 
 Hier onder zie je de meest primaire kleuren die ik ga gebruiken op mijn pagina.
