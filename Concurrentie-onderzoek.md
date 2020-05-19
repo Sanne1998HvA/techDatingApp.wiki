@@ -22,5 +22,7 @@ Ik heb een profiel aangemaakt op relatieplanet om te kijken wat interessant is a
 Ik vond het leuk dat ze automatische hulp hebben voor een eerste introductie tekst.
 Zie hieronder hoe ze dat doen.
 <img width="878" alt="Schermafbeelding 2020-05-19 om 10 08 43" src="https://user-images.githubusercontent.com/55765650/82302027-5b6b9c80-99b9-11ea-9475-be509abb2975.png">
+Hier zie je opties wat je kan kiezen.
 <img width="884" alt="Schermafbeelding 2020-05-19 om 10 09 14" src="https://user-images.githubusercontent.com/55765650/82302039-5dcdf680-99b9-11ea-8e6e-fd228c3a8aae.png">
+Als je iets hierboven invult zorgt hij voor een automatisch gegenereerde tekst voor je profiel zoals hieronder.
 <img width="915" alt="Schermafbeelding 2020-05-19 om 10 09 21" src="https://user-images.githubusercontent.com/55765650/82302050-60305080-99b9-11ea-85b0-34b4beff1ab1.png">
