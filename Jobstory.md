@@ -25,3 +25,15 @@ WIL IK
 makkelijk kunnen filteren 
 
 ZODAT IK iemand kan kiezen die goed bij mij past.
+
+
+### Jobstorie 3
+
+WANNEER IK 
+een profiel aanmaak
+
+WIL IK
+de progressie zien
+
+ZODAT IK 
+weet hoe snel mijn profiel ready is.
