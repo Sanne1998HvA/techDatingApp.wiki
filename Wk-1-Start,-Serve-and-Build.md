@@ -1,11 +1,11 @@
 Deze week ben ik aan de slag gegaan met de boilerplate en de server.
-Ik begon met de boiler plate
-Het de bedoeling om een start te maken aan jou eigen server die uiteindelijk jou bestanden gaat serveren aan de browser. Omdat ik een beginner ben en niet mijn eigen server "from scratch" wilde schrijven heb ik dit via _Express_ gedaan. 
+De boilerplate houd in dat ik NPM packages ging zoeken en downloaden voor mijn feature.
+...
+
+En wat betreft de server was het de bedoeling om een start te maken aan jou eigen server. Deze server gaat uiteindelijk jou bestanden serveren aan de browser. Omdat ik een beginner ben en niet mijn eigen server "from scratch" wilde schrijven heb ik dit via _Express_ gedaan. 
 
 Express Server
 Nadat ik dit gedaan heb was het de bedoeling dat ik deze vragen kon beantwoorden.
-
-Ask yourself upon completion:
 
 How does the app instance work? What makes it possible you can do things like app.get or app.listen?
 What are the req and res parameters?
